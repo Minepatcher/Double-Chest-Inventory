@@ -15,12 +15,13 @@ MonoBehaviour:
   metadata:
     guid: 39d469aed71640a78df86a3feed192ed
     name: Double Chest Inventory
+    version: 0.3.0
     displayName: 
     skipSafetyChecks: 0
     disableScripts: 0
     accessesExtraAssemblies: 1
     disableHarmonyPatching: 0
-    requiredOn: 0
+    requiredOn: 3
     files:
     - path: Scripts/Double Chest Inventory.cs
       guid: 7a99e9e27c37f09489c7ad2ad4da9618
@@ -28,6 +29,7 @@ MonoBehaviour:
     - modName: ExpandedChestUI
       required: 1
   modPath: Assets\Double Chest Inventory
+  steamThumbnailPath: 
   forceReimport: 0
   buildBundles: 0
   cacheBundles: 0

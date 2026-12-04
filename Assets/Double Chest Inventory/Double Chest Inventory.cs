@@ -28,7 +28,7 @@ namespace Double_Chest_Inventory
     // ReSharper disable once InconsistentNaming
     public static class ECSManagerPatch
     {
-        public const string Version = "0.3.0";
+        public const string Version = "0.4.0";
         public const string ModID = "DoubleChestInventoryMod";
         public const string FriendlyName = "Double Chest Inventory Mod";
         internal static readonly Logger Log = new(FriendlyName);
